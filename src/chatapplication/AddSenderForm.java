@@ -6,10 +6,8 @@ import javax.swing.JOptionPane;
 
 public class AddSenderForm extends javax.swing.JFrame {
    
-    private String name;
     private ChatControlRoom chatControlRoom;
     private ChatWindow chatWindow;
-    private boolean nameUpdated = false;
   
     public AddSenderForm(ChatControlRoom chatControlRoom, ChatWindow chatWindow) {
         initComponents();
@@ -114,7 +112,7 @@ public class AddSenderForm extends javax.swing.JFrame {
     }//GEN-LAST:event_txtSenderNameActionPerformed
 
     private void txtSenderNameKeyReleased(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_txtSenderNameKeyReleased
-        
+         
     }//GEN-LAST:event_txtSenderNameKeyReleased
   
     // Variables declaration - do not modify//GEN-BEGIN:variables
